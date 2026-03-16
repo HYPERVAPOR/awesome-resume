@@ -3,7 +3,14 @@
 		"puppeteer": "^24.10.2"
 	},
 	"scripts": {
-		"get": "node github-calendar/getGithubCalendarPng.js"
+		"get": "node github-calendar/getGithubCalendarPng.js",
+		"dev": "node dev-server.js"
 	},
-	"packageManager": "pnpm@10.10.0+sha512.d615db246fe70f25dcfea6d8d73dee782ce23e2245e3c4f6f888249fb568149318637dca73c2c5c8ef2a4ca0d5657fb9567188bfab47f566d1ee6ce987815c39"
+	"packageManager": "pnpm@10.10.0+sha512.d615db246fe70f25dcfea6d8d73dee782ce23e2245e3c4f6f888249fb568149318637dca73c2c5c8ef2a4ca0d5657fb9567188bfab47f566d1ee6ce987815c39",
+	"devDependencies": {
+		"chokidar": "^5.0.0",
+		"express": "^5.2.1",
+		"node-latex": "^3.1.0",
+		"socket.io": "^4.8.3"
+	}
 }

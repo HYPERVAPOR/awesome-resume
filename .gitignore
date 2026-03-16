@@ -1,3 +1,6 @@
+# Compiled output directory
+/dist/
+
 # LaTeX intermediate and output files
 *.aux
 *.lof
