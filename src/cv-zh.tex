@@ -3,6 +3,7 @@
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{enumitem}
+\usepackage{float}
 \usepackage{hyperref}
 \usepackage{setspace}
 \usepackage{ulem}
@@ -17,6 +18,16 @@
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
+
+% 取消段落首行缩进
+\setlength{\parindent}{0pt}
+
+% 设置英文和数字使用 Times 字体
+\usepackage{mathptmx}
+\renewcommand{\familydefault}{\rmdefault}
+
+% 设置行间距
+\linespread{1.1}
 
 % 标题格式设置
 \titleformat{\section}{\Large\bfseries}{\thesection}{1em}{}
@@ -39,16 +50,16 @@
 \end{center}
 
 % 个人照片
-\begin{textblock*}{5cm}(17cm, 0.2cm) % 在页面左上角右移10cm，下移5cm处放置图片
-    \includegraphics[width=1in]{../assets/profile.jpg}
-  \end{textblock*}
+% \begin{textblock*}{5cm}(17cm, 0.2cm) % 在页面左上角右移10cm，下移5cm处放置图片
+%     \includegraphics[width=1in]{../assets/profile.jpg}
+%   \end{textblock*}
 
 % 个人信息
 \begin{center}
-    {\songti 邮箱：}{\fontfamily{ptm}\selectfont \href{mailto:liuzhening_roeh@163.com}{liuzhening\_roeh@163.com}} \hspace{1em}
-    {\songti 电话：}{\fontfamily{ptm}\selectfont \href{tel:+8618234357464}{+86 18234357464}} \hspace{1em}
-    {\songti 微信：}{\fontfamily{ptm}\selectfont hyper\_vapor} \hspace{1em}
-    {\songti 主页：}{\fontfamily{ptm}\selectfont \uline{\href{https://hyper-vapor.github.io}{点此预览}}}
+    {\fontfamily{ptm}\selectfont \href{mailto:me@hypervapor.org}{me@hypervapor.org}} \hspace{1em}
+    {\fontfamily{ptm}\selectfont \href{tel:+8618234357464}{+86 18234357464}} \hspace{1em}
+    {\songti \uline{\href{https://hypervapor.org}{Website}}} \hspace{1em}
+    {\songti \uline{\href{https://github.com/HYPERVAPOR}{GitHub}}}
 \end{center}
 
 \hrule
@@ -75,12 +86,10 @@
 % 技术能力
 {\heiti 技术能力}
 \begin{itemize}[itemsep=0pt,parsep=0pt,topsep=0pt]
-    \item {\songti 熟悉JavaScript / TypeScript ES6+语法、对Javascript事件循环、原型链、闭包等特性有深刻理解}
-    \item {\songti 掌握React框架，理解组件化、状态管理、生命周期、Hooks、虚拟DOM、Diff算法等原理}
-    \item {\songti 熟悉Vite / Next.js / Webpack等构建工具或脚手架、npm / pnpm / yarn 包管理器，有前端工程化思维}
-    \item {\songti 使用过TailwindCSS / Scss / Css Modules等CSS预处理器，有CSS布局、动画、响应式设计经验}
-    \item {\songti 熟悉Express.js / FastAPI / Flask / PostgreSQL等后端生态，结合Baas平台可构建全栈应用}
-    \item {\songti 了解Agent / RAG / Prompt设计范式，参与过LLMs应用层开发}
+    \item {\songti 语言：TypeScript ES6+、Python 3，熟悉语言特性}
+    \item {\songti 前端：React / Next.js 框架，Vite / Turbopack / pnpm / TailwindCSS，熟悉前端工程化}
+    \item {\songti 后端：FastAPI / Supabase (PostgreSQL)}
+    \item {\songti 云：Railway、Vercel}
 \end{itemize}
 
 \vspace{1em}
@@ -90,18 +99,20 @@
 % 实习经历
 {\heiti 实习经历}
 
-{\heiti 北京·海淀·五道口 \quad$|$\quad PuppyAgent \quad$|$\quad 前端开发 / 大模型应用开发 \quad$|$\quad 2025.06-2025.09}
+{\songti 北京·海淀 \quad$|$\quad Puppyone AI \quad$|$\quad 全栈工程师 \quad$|$\quad 2025.06-2026.03}
 
+{\songti 产品介绍：}
 \begin{itemize}[itemsep=0pt,parsep=0pt,topsep=0pt]
-    \item 负责PuppyAgent的Web端开发，包括前端页面设计、开发和维护
-    \item 负责PuppyAgent的大模型应用开发，包括大模型应用的开发和维护
+    \item {\songti Puppyone AI 是专为 AI Agent 构造的文件系统，托管、治理、备份和版本控制上下文}
+    \item {\songti 从数据源连接同步，并通过 MCP、OpenClaw、OpenAPI、SDK 或 CLI 分发给 Agent}
 \end{itemize}
 
-{\heiti 地点 \quad$|$\quad 公司名 \quad$|$\quad 职位 \quad$|$\quad 起止时间}
+\vspace{0.5em}
 
+{\songti 工作内容：}
 \begin{itemize}[itemsep=0pt,parsep=0pt,topsep=0pt]
-    \item 职位描述
-    \item 突出业绩
+    \item {\songti 业务功能开发：负责连接各类 SaaS 平台、配置 OAuth 认证、实现数据清洗与同步等核心功能}
+    \item {\songti 运营自动化：通过 OpenClaw 接入 Discord 服务器，实现打卡、报销、CMS、SEO 等业务流程自动化}
 \end{itemize}
 
 \vspace{1em}
@@ -111,18 +122,22 @@
 % 项目经历
 {\heiti 项目经历}
 
-{\heiti Prodlens \quad$|$\quad 最新AI产品数据分析与评测 \quad$|$\quad \uline{\href{https://prodlens.hypervapor.cloud}{点此预览}} \quad$|$\quad \uline{\href{https://github.com/HYPERVAPOR/prodlens}{Github仓库}}
+{\songti Turtle Soup \quad$|$\quad Multiplayer Deduction Game \quad$|$\quad \uline{\href{https://turtle.puzzlegames.toys/}{在线体验}} \quad$|$\quad \uline{\href{https://github.com/HYPERVAPOR/puzzle-games}{GitHub}}
 
+{\songti 基于AI的在线多人海龟汤游戏，支持实时对战和智能谜题生成，技术栈：Next.js 16 + React 19 + TypeScript + Tailwind CSS v4 + SSE + JWT}
+
+\vspace{0.5em}
+
+{\songti 核心特性：}
 \begin{itemize}[itemsep=0pt,parsep=0pt,topsep=0pt]
-    \item {\songti 负责Prodlens的Web端开发，包括前端页面设计、开发和维护}
-    \item {\songti 负责Prodlens的大模型应用开发，包括大模型应用的开发和维护}
+    \item {\songti 多人实时对战：支持多玩家同时参与，SSE实现低延迟通信}
+    \item {\songti AI驱动：集成OpenRouter API，智能判断问题并生成谜题}
+    \item {\songti 实时聊天：Telegram风格的聊天界面，支持消息实时同步}
+    \item {\songti 现代深色主题：精美的深色模式UI设计}
+    \item {\songti 安全可靠：输入验证、注入防护、JWT身份认证}
+    \item {\songti 响应式设计：同时优化桌面端和移动端体验}
 \end{itemize}
 
-{\heiti 其他项目 \quad$|$\quad 简短描述 \quad$|$\quad \uline{\href{https://prodlens.hypervapor.cloud}{点此预览}} \quad$|$\quad \uline{\href{https://github.com/HYPERVAPOR/prodlens}{Github仓库}}
-\begin{itemize}[itemsep=0pt,parsep=0pt,topsep=0pt]
-    \item {\songti 描述信息1}
-    \item {\songti 描述信息2}
-\end{itemize}
 \vspace{1em}
 \hrule
 \vspace{1em}
@@ -136,31 +151,16 @@
     \item {\songti 参与编写研究生教材《大语言模型系统工程理论与实践》}
 \end{itemize}
 
-\vspace{1em}
+\vspace{0.3em}
 \hrule
-\vspace{1em}
+\vspace{0.2em}
 
-% 自我评价
-{\heiti 自我评价}
+% 贡献图
+{\heiti 贡献图}
+\vspace{0.2em}
 
-\begin{itemize}[itemsep=0pt,parsep=0pt,topsep=0pt]
-    \item {\songti 卓越的产品思维，能理解用户需求，并设计出优秀的产品}
-    \item {\songti 熟悉基于看板和Git版本控制的团队协作开发流程，能快速响应需求变化}
-    \item {\songti 正在充分利用AI工作流运营自媒体账号，粉丝量1000+，点赞量1000+，评论量1000+}
-    \item {\songti 可实习六个月及以上，不限地域}
-\end{itemize}
-
-\vspace{1em}
-\hrule
-\vspace{1em}
-
-% 贡献日历
-{\heiti 贡献日历}
-
-\begin{figure}[h]
-    \centering
-    \includegraphics[width=0.8\textwidth]{../assets/github-contributions.png}
-\end{figure}
-
+\begin{center}
+\includegraphics[width=0.95\textwidth,height=0.28\textheight,keepaspectratio]{../assets/contributions.png}
+\end{center}
 
 \end{document}
