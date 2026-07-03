@@ -11,9 +11,9 @@ const server = http.createServer(app);
 const io = socketIo(server);
 
 const PORT = 3000;
-const TEX_FILE = path.join(__dirname, 'src', 'cv-zh.tex');
+const TEX_FILE = path.join(__dirname, 'src', 'cv-yangpengyu.tex');
 const DIST_DIR = path.join(__dirname, 'dist');
-const PDF_FILE = path.join(DIST_DIR, 'cv-zh.pdf');
+const PDF_FILE = path.join(DIST_DIR, 'cv-yangpengyu.pdf');
 
 // 确保输出目录存在
 if (!fs.existsSync(DIST_DIR)) {
@@ -165,7 +165,7 @@ app.get('/', (req, res) => {
         <div class="info">
             <h2>📋 功能说明</h2>
             <ul>
-                <li>编辑 src/cv-zh.tex 文件，自动重新编译</li>
+                <li>编辑 src/cv-yangpengyu.tex 文件，自动重新编译</li>
                 <li>编译成功后自动刷新 PDF 预览</li>
                 <li>显示编译错误信息（如果有）</li>
                 <li>使用 XeLaTeX 编译器，完美支持中文</li>
@@ -177,7 +177,7 @@ app.get('/', (req, res) => {
                 <button class="reload-btn" onclick="reloadPDF()">🔄 手动刷新</button>
             </div>
             <div class="iframe-wrapper">
-                <iframe id="pdf-frame" src="/dist/cv-zh.pdf"></iframe>
+                <iframe id="pdf-frame" src="/dist/cv-yangpengyu.pdf"></iframe>
             </div>
             <div id="compile-info" class="compile-info">
                 等待编译...
@@ -223,7 +223,7 @@ app.get('/', (req, res) => {
 
         function reloadPDF() {
             const timestamp = new Date().getTime();
-            pdfFrame.src = '/dist/cv-zh.pdf?t=' + timestamp;
+            pdfFrame.src = '/dist/cv-yangpengyu.pdf?t=' + timestamp;
         }
 
         // 初始加载
@@ -239,7 +239,7 @@ function compileLatex() {
   return new Promise((resolve, reject) => {
     // 在 src 目录中运行 xelatex，这样相对路径才能正确解析
     const srcDir = path.join(__dirname, 'src');
-    const texFile = 'cv-zh.tex';
+    const texFile = 'cv-yangpengyu.tex';
     const command = `cd "${srcDir}" && xelatex -interaction=nonstopmode -output-directory="../${path.basename(DIST_DIR)}" "${texFile}"`;
 
     exec(command, { cwd: srcDir }, (error, stdout, stderr) => {
